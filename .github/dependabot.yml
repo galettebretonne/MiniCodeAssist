@@ -4,3 +4,6 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    # Attendre 7 jours avant de proposer une nouvelle version (limite le risque de version compromise)
+    cooldown:
+      default-days: 7
